@@ -1,4 +1,4 @@
-# Carservice — Control de piezas para talleres
+# Rivet — Control de piezas para talleres
 
 Aplicación web para llevar el control de las piezas de un taller, con dos secciones:
 
