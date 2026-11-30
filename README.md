@@ -78,6 +78,26 @@ Opciones gratuitas:
 
 ---
 
+## Adaptar el aspecto a tu taller
+
+Todo el aspecto de la app sale de un único bloque al principio de
+`index.html`, marcado como **TEMA DEL TALLER**. Ahí se cambian:
+
+- la letra (`--t-font`),
+- los colores de la marca (`--t-brand` para el resumen y los botones,
+  `--t-accent` para la segunda palabra del logo),
+- el fondo y los bordes,
+- la forma de las esquinas (`--t-r`, `--t-r-sm`, `--t-r-pill`).
+
+El nombre del logo está en la barra superior (`brandmark`).
+
+Los colores de aviso van en un bloque aparte y conviene no tocarlos, para
+que signifiquen lo mismo en todos los talleres: naranja para el retraso,
+amarillo para lo que está en espera, azul para lo que falta por hacer y
+verde para lo hecho.
+
+---
+
 ## Copias de seguridad
 
 Con Supabase configurado, la app guarda una **copia automática cada día** y
