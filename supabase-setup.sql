@@ -1,5 +1,5 @@
 -- ============================================================
---  Rivet — Configuración de la base de datos (proyecto nuevo)
+--  Bielify — Configuración de la base de datos (proyecto nuevo)
 --  Pega y ejecuta todo esto en: Supabase → SQL Editor
 --
 --  Crea las tres tablas que usa la app y deja el acceso restringido
